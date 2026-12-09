@@ -1,6 +1,18 @@
 const dialogo = document.querySelector(".visor");
 const titulo = document.querySelector("#titulo-visor");
 const imagen = document.querySelector(".imagen-visor");
+const pagina = document.querySelector(".pagina-visor");
+const zoom = document.querySelector("#zoom-certificado");
+const abrir = document.querySelector("#abrir-certificado");
+
+function ajustarVista(ampliado) {
+  dialogo.classList.toggle("ampliado", ampliado);
+  zoom.textContent = ampliado ? "Ajustar" : "Ampliar";
+  pagina.scrollLeft = ampliado ? (pagina.scrollWidth - pagina.clientWidth) / 2 : 0;
+  pagina.scrollTop = 0;
+}
+
+zoom.addEventListener("click", () => ajustarVista(!dialogo.classList.contains("ampliado")));
 
 for (const carrusel of document.querySelectorAll(".carrusel")) {
   const controles = carrusel.closest("section").querySelector(".controles");
@@ -37,10 +49,15 @@ for (const carrusel of document.querySelectorAll(".carrusel")) {
 for (const enlace of document.querySelectorAll(".documento")) {
   enlace.addEventListener("click", (evento) => {
     if (evento.ctrlKey || evento.metaKey || evento.shiftKey || evento.altKey) return;
-    evento.preventDefault();
+    if (typeof dialogo.showModal !== "function") return;
+    const miniatura = enlace.querySelector("img");
     titulo.textContent = enlace.querySelector(".titulo-tarjeta").textContent;
+    imagen.alt = miniatura.alt;
+    imagen.style.setProperty("--ancho-imagen", `${miniatura.getAttribute("width")}px`);
     imagen.src = enlace.href;
-    imagen.alt = enlace.querySelector("img").alt;
+    abrir.href = enlace.href;
     dialogo.showModal();
+    ajustarVista(false);
+    evento.preventDefault();
   });
 }

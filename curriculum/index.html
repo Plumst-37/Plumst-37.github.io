@@ -6,8 +6,8 @@
   <meta name="description" content="Perfil y certificados de Reinaldo Liendo Espinoza en redes, fibra óptica, cableado y seguridad.">
   <meta name="theme-color" content="#f7f8f6">
   <title>Certificados | Reinaldo Liendo Espinoza</title>
-  <link rel="stylesheet" href="estilos.css?v=2">
-  <script type="module" src="carrusel.js"></script>
+  <link rel="stylesheet" href="estilos.css?v=3">
+  <script type="module" src="carrusel.js?v=3"></script>
 </head>
 <body>
   <main class="marco formacion" id="certificados">
@@ -39,7 +39,7 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Conceptos básicos de redes</span>
               <span class="emisor">Cisco Networking Academy · 2025</span>
-              <span class="ampliar" aria-hidden="true">↗</span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
             </span>
           </a>
         </li>
@@ -49,7 +49,7 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Fundamentos de redes LAN y fibra óptica</span>
               <span class="emisor">Brainamics</span>
-              <span class="ampliar" aria-hidden="true">↗</span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
             </span>
           </a>
         </li>
@@ -59,27 +59,27 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Fundamentos, estándares y buenas prácticas en cableado estructurado</span>
               <span class="emisor">Brainamics · 2026</span>
-              <span class="ampliar" aria-hidden="true">↗</span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
             </span>
           </a>
         </li>
         <li class="tarjeta">
           <a class="documento" href="imagenes/operador-fusionadora.webp" target="_blank" rel="noopener">
-            <img src="imagenes/operador-fusionadora.webp" alt="Vista previa del certificado de operación de una fusionadora de fibra óptica" width="1109" height="857" loading="lazy" decoding="async">
+            <img src="imagenes/operador-fusionadora.webp" alt="Vista previa del certificado de operación de una fusionadora de fibra óptica" width="1109" height="857" decoding="async">
             <span class="detalle">
               <span class="titulo-tarjeta">Operador de máquina fusionadora de fibra óptica</span>
               <span class="emisor">Brainamics</span>
-              <span class="ampliar" aria-hidden="true">↗</span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
             </span>
           </a>
         </li>
         <li class="tarjeta">
           <a class="documento" href="imagenes/seguridad-en-redes.webp" target="_blank" rel="noopener">
-            <img src="imagenes/seguridad-en-redes.webp" alt="Vista previa del certificado de seguridad en redes" width="1109" height="857" loading="lazy" decoding="async">
+            <img src="imagenes/seguridad-en-redes.webp" alt="Vista previa del certificado de seguridad en redes" width="1109" height="857" decoding="async">
             <span class="detalle">
               <span class="titulo-tarjeta">Fundamentos de seguridad en redes</span>
               <span class="emisor">Brainamics</span>
-              <span class="ampliar" aria-hidden="true">↗</span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
             </span>
           </a>
         </li>
@@ -92,7 +92,13 @@
       <h2 id="titulo-visor">Documento</h2>
       <form method="dialog"><button type="submit" aria-label="Cerrar vista previa">×</button></form>
     </div>
-    <img class="imagen-visor" alt="">
+    <div class="herramientas-visor">
+      <button class="boton" type="button" id="zoom-certificado">Ampliar</button>
+      <a class="boton" id="abrir-certificado" target="_blank" rel="noopener">Abrir imagen <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="pagina-visor" tabindex="0" role="region" aria-label="Imagen del certificado">
+      <img class="imagen-visor" alt="">
+    </div>
   </dialog>
 </body>
 </html>
