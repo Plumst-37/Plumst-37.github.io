@@ -71,3 +71,20 @@ body {
 .hidden {
   display: none;
 }
+
+.perfil-profesional {
+  display: table;
+  margin: 1.6rem 1.6rem 0 auto;
+  padding: .9rem 1.4rem;
+  border-radius: .6rem;
+  background: #29234a;
+  color: white;
+  font: 650 1.4rem/1.4 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.perfil-profesional:hover,
+.perfil-profesional:focus-visible {
+  background: #49377d;
+  text-decoration: underline;
+}
