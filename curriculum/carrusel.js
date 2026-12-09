@@ -17,16 +17,29 @@ zoom.addEventListener("click", () => ajustarVista(!dialogo.classList.contains("a
 for (const carrusel of document.querySelectorAll(".carrusel")) {
   const controles = carrusel.closest("section").querySelector(".controles");
   const [anterior, siguiente] = controles.querySelectorAll("button");
+  const posicion = controles.querySelector(".posicion");
+  const tarjetas = Array.from(carrusel.querySelectorAll(".tarjeta"));
 
   function actualizarControles() {
     anterior.disabled = carrusel.scrollLeft <= 2;
     siguiente.disabled = carrusel.scrollLeft + carrusel.clientWidth >= carrusel.scrollWidth - 2;
+
+    const vista = carrusel.getBoundingClientRect();
+    const visibles = tarjetas.flatMap((tarjeta, indice) => {
+      const rect = tarjeta.getBoundingClientRect();
+      return rect.left >= vista.left - 2 && rect.right <= vista.right + 2 ? [indice + 1] : [];
+    });
+    if (visibles.length) {
+      const primero = visibles[0];
+      const ultimo = visibles[visibles.length - 1];
+      const rango = primero === ultimo ? primero : `${primero}–${ultimo}`;
+      posicion.textContent = `${rango} de ${tarjetas.length}`;
+    }
   }
 
   controles.hidden = false;
 
   function mover(paso) {
-    const tarjetas = carrusel.querySelectorAll(".tarjeta");
     if (tarjetas.length < 2) return;
     const distancia = tarjetas[1].offsetLeft - tarjetas[0].offsetLeft;
     const behavior = matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth";

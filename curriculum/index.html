@@ -4,32 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Perfil y certificados de Reinaldo Liendo Espinoza en redes, fibra óptica, cableado y seguridad.">
-  <meta name="theme-color" content="#f7f8f6">
+  <meta name="theme-color" content="#f5f6fa">
   <title>Certificados | Reinaldo Liendo Espinoza</title>
-  <link rel="stylesheet" href="estilos.css?v=3">
-  <script type="module" src="carrusel.js?v=3"></script>
+  <link rel="stylesheet" href="estilos.css?v=4">
+  <script type="module" src="carrusel.js?v=4"></script>
 </head>
 <body>
   <main class="marco formacion" id="certificados">
     <header class="encabezado">
-      <p class="nombre">Reinaldo Liendo Espinoza</p>
+      <div class="identidad">
+        <p class="nombre">Reinaldo Liendo Espinoza</p>
+        <p class="especialidad">Redes, fibra óptica y seguridad</p>
+      </div>
+      <details class="compartir">
+        <summary class="boton" aria-label="Compartir QR"><span><span class="compartir-texto">Compartir </span>QR</span></summary>
+        <div class="panel-qr">
+          <img src="imagenes/qr-curriculum-reinaldo-liendo.png" alt="Código QR de estos certificados" width="144" height="144">
+          <a href="imagenes/qr-curriculum-reinaldo-liendo.png" download>Descargar QR</a>
+        </div>
+      </details>
     </header>
 
     <section aria-labelledby="titulo-certificados">
       <div class="encabezado-seccion">
         <h1 id="titulo-certificados">Certificados</h1>
-        <div class="herramientas">
-          <details class="compartir">
-            <summary class="boton">QR</summary>
-            <div class="panel-qr">
-              <img src="imagenes/qr-curriculum-reinaldo-liendo.png" alt="Código QR de estos certificados" width="144" height="144">
-              <a href="imagenes/qr-curriculum-reinaldo-liendo.png" download>Descargar QR</a>
-            </div>
-          </details>
-          <div class="controles" role="group" aria-label="Navegación del carrusel" hidden>
-            <button type="button" data-paso="-1" aria-label="Certificado anterior" aria-controls="carrusel">←</button>
-            <button type="button" data-paso="1" aria-label="Certificado siguiente" aria-controls="carrusel">→</button>
-          </div>
+        <div class="controles" role="group" aria-label="Navegación del carrusel" hidden>
+          <span class="posicion" aria-hidden="true"></span>
+          <button type="button" data-paso="-1" aria-label="Certificado anterior" aria-controls="carrusel">←</button>
+          <button type="button" data-paso="1" aria-label="Certificado siguiente" aria-controls="carrusel">→</button>
         </div>
       </div>
       <ul id="carrusel" class="carrusel" tabindex="0" aria-label="Certificados de Reinaldo Liendo">
@@ -39,7 +41,7 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Conceptos básicos de redes</span>
               <span class="emisor">Cisco Networking Academy · 2025</span>
-              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">→</span></span>
             </span>
           </a>
         </li>
@@ -49,7 +51,7 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Fundamentos de redes LAN y fibra óptica</span>
               <span class="emisor">Brainamics</span>
-              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">→</span></span>
             </span>
           </a>
         </li>
@@ -59,7 +61,7 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Fundamentos, estándares y buenas prácticas en cableado estructurado</span>
               <span class="emisor">Brainamics · 2026</span>
-              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">→</span></span>
             </span>
           </a>
         </li>
@@ -69,7 +71,7 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Operador de máquina fusionadora de fibra óptica</span>
               <span class="emisor">Brainamics</span>
-              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">→</span></span>
             </span>
           </a>
         </li>
@@ -79,7 +81,7 @@
             <span class="detalle">
               <span class="titulo-tarjeta">Fundamentos de seguridad en redes</span>
               <span class="emisor">Brainamics</span>
-              <span class="ampliar">Ver certificado <span aria-hidden="true">↗</span></span>
+              <span class="ampliar">Ver certificado <span aria-hidden="true">→</span></span>
             </span>
           </a>
         </li>
